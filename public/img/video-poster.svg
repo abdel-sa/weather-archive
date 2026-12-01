@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d4e89"/>
+      <stop offset="1" stop-color="#7fb2e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.25">
+    <ellipse cx="260" cy="170" rx="150" ry="45"/>
+    <ellipse cx="340" cy="140" rx="95" ry="55"/>
+    <ellipse cx="980" cy="230" rx="170" ry="50"/>
+    <ellipse cx="1060" cy="195" rx="100" ry="60"/>
+  </g>
+  <!-- Skyline -->
+  <path fill="#0f2c4f" opacity="0.85" d="M0 720V560h70v-40h60v60h50v-120h40v-30h20v30h40v150h60v-90h80v-50h30v50h60v120h50v-200l40-40 40 40v200h60v-80h90v100h50v-170h30v-25h30v25h30v170h70v-110h60v60h80v-140h50v140h70v-60h70v200z"/>
+  <!-- Play icon -->
+  <circle cx="640" cy="330" r="70" fill="#ffffff" opacity="0.9"/>
+  <path d="M618 295v70l58-35z" fill="#1d4e89"/>
+  <text x="640" y="450" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#ffffff">Time-lapse video coming soon</text>
+  <text x="640" y="495" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#e3eefb">The video will be generated later by the VideoService</text>
+</svg>

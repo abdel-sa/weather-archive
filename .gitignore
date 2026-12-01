@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+preferences.arc
+prefs.arc
+
+# Architect / SAM build artifacts
+sam.json
+sam.yaml
+.aws-sam/
+.arc-env
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

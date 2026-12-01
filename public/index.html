@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Weather Archive</title>
+  <meta name="description" content="Historical weather data and time-lapse videos from webcams in European cities.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+  <main class="home-main">
+    <h1 class="logo logo-large">
+      <img src="img/logo.svg" alt="" width="96" height="72">
+      <span>The Weather <strong>Archive</strong></span>
+    </h1>
+    <p class="tagline">Historical weather data from webcams across Europe</p>
+
+    <form id="search-form" class="search" role="search" autocomplete="off" novalidate>
+      <div class="search-box">
+        <label for="city-input" class="visually-hidden">City</label>
+        <input
+          id="city-input"
+          class="search-input"
+          type="text"
+          placeholder="Search a city, e.g. Vienna"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="city-list"
+          aria-describedby="search-error"
+        >
+        <button type="submit" class="search-button">Search</button>
+        <ul id="city-list" class="suggestions" role="listbox" hidden></ul>
+      </div>
+      <p id="search-error" class="error-message" role="alert" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="footer">The Weather Archive &middot; Serverless Computing Project</footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/autocomplete.js"></script>
+</body>
+</html>

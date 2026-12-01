@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>City &middot; The Weather Archive</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="city">
+  <header class="topbar">
+    <a href="index.html" class="logo logo-small" aria-label="The Weather Archive - back to start page">
+      <img src="img/logo.svg" alt="" width="48" height="36">
+      <span>The Weather <strong>Archive</strong></span>
+    </a>
+  </header>
+
+  <main class="city-main">
+    <!-- Shown when the topic is missing or unknown -->
+    <section id="topic-error" class="card notice" hidden>
+      <h1>City not found</h1>
+      <p id="topic-error-text"></p>
+      <a href="index.html" class="button">Back to search</a>
+    </section>
+
+    <!-- Main content for a valid city -->
+    <div id="city-content" hidden>
+      <div class="city-header">
+        <h1 id="city-name"></h1>
+        <p class="subtitle">Hourly mean values from the city webcam</p>
+      </div>
+
+      <section class="card controls" aria-label="Select date and hour">
+        <div class="control">
+          <label for="date-input">Date</label>
+          <input id="date-input" type="date" required>
+          <div id="day-list" class="day-list" aria-label="Available days"></div>
+        </div>
+
+        <div class="control">
+          <label for="hour-slider">Hour: <span id="hour-label">--:--</span></label>
+          <input id="hour-slider" type="range" min="0" max="23" step="1" value="12">
+          <div id="hour-strip" class="hour-strip" aria-hidden="true"></div>
+          <p class="hint">Grey hours have no data and cannot be selected.</p>
+        </div>
+
+        <dl class="values" aria-live="polite">
+          <div class="value value-temp">
+            <dt>Temperature</dt>
+            <dd id="value-temp">&ndash;</dd>
+          </div>
+          <div class="value value-humidity">
+            <dt>Humidity</dt>
+            <dd id="value-humidity">&ndash;</dd>
+          </div>
+          <div class="value value-pressure">
+            <dt>Pressure</dt>
+            <dd id="value-pressure">&ndash;</dd>
+          </div>
+        </dl>
+
+        <p id="date-error" class="error-message" role="alert" aria-live="polite"></p>
+      </section>
+
+      <div class="grid">
+        <section class="card">
+          <h2>Time-lapse video</h2>
+          <div class="video-wrapper">
+            <video id="city-video" controls preload="none" poster="img/video-poster.svg">
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+          <p class="hint">Placeholder: the video will be generated later by the VideoService from the webcam images.</p>
+        </section>
+
+        <section class="card">
+          <h2>Hourly mean values</h2>
+          <div class="chart-wrapper">
+            <canvas id="weather-chart" aria-label="Line chart with temperature, humidity and pressure per hour" role="img"></canvas>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">The Weather Archive &middot; Serverless Computing Project &middot; Draft with dummy data</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/city.js"></script>
+</body>
+</html>

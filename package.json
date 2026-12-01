@@ -1,0 +1,17 @@
+{
+  "name": "weather-archive",
+  "version": "0.1.0",
+  "description": "The Weather Archive - historical weather data from European webcams (frontend draft)",
+  "private": true,
+  "scripts": {
+    "start": "arc sandbox",
+    "deploy": "arc deploy",
+    "deploy:production": "arc deploy --production"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@architect/architect": "^12.0.1"
+  }
+}
